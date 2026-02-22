@@ -121,7 +121,7 @@ To work as a Software Engineer in a top-tier technology company and contribute t
 
 - LinkedIn: https://www.linkedin.com/in/rahul-kr-cse/
 - Email: your-rahul.cse.kr@gmail.com  
-- Portfolio: your-https://portfolio-rahul-mu.vercel.app/  
+- Portfolio: your-https://ortfolio-rahul-mu.vercel.app/  
 
 ---
 
