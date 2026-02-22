@@ -99,7 +99,7 @@ Currently building academic and real-world software systems while preparing for 
 # ⚙️ Tech Stack
 
 **Languages:**  
-C, C++, Java , JavaScript, PHP, MYSQL , React.js  
+C, C++, Java , Python,JavaScript, PHP, MYSQL , React.js  
 
 **Frontend:**  
 HTML, CSS, React, Bootstrap ,Tailwind 
